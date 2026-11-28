@@ -60,11 +60,11 @@ export const clientConfig: ClientConfig = {
   description: "[Add a brief introduction to your business, the services you provide, and the customers or areas you serve.]",
   tradeCategory: "[Business Category]",
   phoneDisplay: "[Phone Number]",
-  // Contact actions point to the contact section until real contact details are added.
-  phoneHref: "#contact",
-  smsHref: "#contact",
+  // Replace these fictional example targets with the business's real contact details.
+  phoneHref: "tel:+15555550100",
+  smsHref: "sms:+15555550100",
   email: "[Email Address]",
-  emailHref: "#contact",
+  emailHref: "mailto:hello@example.com",
   address: "[Street Address, City, State ZIP]",
   serviceAreas: ["[City or Area]", "[City or Area]", "[City or Area]", "[City or Area]"],
   licenseNumber: "[License, certification, or credential]",
