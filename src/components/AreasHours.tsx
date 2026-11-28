@@ -13,15 +13,15 @@ export const AreasHours: React.FC = () => {
             <div>
               <div className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-sky-700 bg-sky-50 border border-sky-200 px-3 py-1 rounded-full mb-4">
                 <MapPin className="w-3.5 h-3.5" />
-                <span>Local Service Coverage</span>
+                <span>Service Coverage</span>
               </div>
 
               <h2 className="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-                Proudly Serving Your Neighborhood
+                Serving Your Area
               </h2>
 
               <p className="mt-4 text-slate-600 text-base leading-relaxed">
-                We station stocked mobile service vans throughout the region to deliver prompt, dependable arrival times without excess dispatch delays.
+                Add a short description of your service area and how customers can check availability.
               </p>
 
               {/* Service Areas Pills Grid */}
@@ -46,14 +46,14 @@ export const AreasHours: React.FC = () => {
                 </div>
                 <div>
                   <h4 className="text-base font-bold text-slate-900">
-                    Located just outside these towns?
+                    Outside this service area?
                   </h4>
                   <p className="mt-1 text-sm text-slate-600">
                     We frequently accommodate customers in neighboring communities. Call{' '}
                     <a href={clientConfig.phoneHref} className="font-semibold text-sky-700 hover:underline">
                       {clientConfig.phoneDisplay}
                     </a>{' '}
-                    to verify immediate schedule availability.
+                    to ask about availability.
                   </p>
                 </div>
               </div>
@@ -71,7 +71,7 @@ export const AreasHours: React.FC = () => {
                   Business Hours & Availability
                 </h3>
                 <p className="text-xs text-slate-400 uppercase tracking-wider font-semibold">
-                  Prompt Dispatches
+                  [Add an availability note]
                 </p>
               </div>
             </div>
@@ -102,7 +102,7 @@ export const AreasHours: React.FC = () => {
                     {clientConfig.licenseNumber}
                   </div>
                   <div className="text-xs text-slate-300 mt-1">
-                    Fully insured with $2,000,000 general liability and workers' compensation coverage.
+                    [Add relevant insurance or credential details]
                   </div>
                 </div>
               </div>
@@ -112,7 +112,7 @@ export const AreasHours: React.FC = () => {
             {clientConfig.address && (
               <div className="mt-4 flex items-center gap-2 text-xs text-slate-400">
                 <MapPin className="w-4 h-4 text-sky-400 shrink-0" />
-                <span>Headquarters: {clientConfig.address}</span>
+                <span>Address: {clientConfig.address}</span>
               </div>
             )}
           </div>

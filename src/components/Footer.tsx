@@ -27,7 +27,7 @@ export const Footer: React.FC = () => {
             )}
 
             <div className="text-xs text-slate-500">
-              Licensed, bonded, and insured for residential and commercial contracting.
+              [Add a brief description of your business and relevant credentials.]
             </div>
           </div>
 
@@ -99,7 +99,7 @@ export const Footer: React.FC = () => {
               )}
               <li className="flex items-start gap-2.5 text-xs text-slate-400">
                 <Clock className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                <span>24/7 Priority Emergency Dispatch</span>
+                <span>[Add business hours or availability]</span>
               </li>
             </ul>
           </div>
@@ -131,7 +131,7 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-6">
             <span>Clean Code & Static Speed</span>
             <span>•</span>
-            <span>Cloudflare Pages & Vercel Ready</span>
+            <span>[Add a footer link or note]</span>
           </div>
         </div>
       </div>

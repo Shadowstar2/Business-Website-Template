@@ -22,7 +22,7 @@ export const FAQ: React.FC = () => {
             Frequently Asked Questions
           </h2>
           <p className="mt-3 text-base text-slate-600">
-            Have questions before scheduling? Here are the facts our customers ask most often.
+            Add answers to common questions about your business here.
           </p>
         </div>
 
@@ -69,7 +69,7 @@ export const FAQ: React.FC = () => {
             Have a different question or an urgent situation?
           </h4>
           <p className="text-slate-600 text-sm mt-1 mb-4">
-            Our team is available right now to provide transparent advice and schedule visits.
+            Add a short note about how your team can help.
           </p>
           <a
             href={clientConfig.phoneHref}

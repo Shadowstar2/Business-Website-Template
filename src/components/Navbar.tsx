@@ -26,15 +26,15 @@ export const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-20">
           {/* Brand Logo / Monogram & Name */}
-          <a href="#" className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-sky-500 rounded-lg p-1">
+          <a href="#" className="flex min-w-0 items-center gap-2 sm:gap-3 group focus:outline-none focus:ring-2 focus:ring-sky-500 rounded-lg p-1">
             <div className="w-11 h-11 rounded-xl bg-slate-900 text-white flex items-center justify-center font-bold text-lg tracking-wider shadow-md group-hover:bg-sky-600 transition-colors">
               {initials}
             </div>
-            <div className="flex flex-col">
+            <div className="flex min-w-0 flex-col">
               <span className="font-extrabold text-slate-900 text-lg leading-tight tracking-tight group-hover:text-sky-600 transition-colors line-clamp-1">
                 {clientConfig.businessName}
               </span>
-              <span className="text-xs font-semibold uppercase tracking-wider text-slate-500 flex items-center gap-1">
+              <span className="text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-slate-500 flex items-center gap-1 truncate">
                 <Shield className="w-3 h-3 text-sky-600 shrink-0 inline" />
                 {clientConfig.tradeCategory}
               </span>

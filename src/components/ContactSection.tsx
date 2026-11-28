@@ -11,13 +11,13 @@ export const ContactSection: React.FC = () => {
           <div className="text-center max-w-2xl mx-auto mb-10">
             <span className="text-xs font-bold uppercase tracking-wider text-sky-400 bg-sky-950/80 border border-sky-500/30 px-3.5 py-1.5 rounded-full inline-flex items-center gap-1.5">
               <CheckCircle2 className="w-3.5 h-3.5 text-sky-400" />
-              <span>Direct Communication • Fast Response</span>
+              <span>We’re Here to Help</span>
             </span>
             <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-white tracking-tight">
               Get in Touch Directly
             </h2>
             <p className="mt-3 text-slate-300 text-sm sm:text-base leading-relaxed">
-              No slow quote forms or automated phone trees. Connect straight with an on-duty master tradesperson via your preferred method.
+              Add a short note about the best way for customers to reach your team.
             </p>
           </div>
 
@@ -33,7 +33,7 @@ export const ContactSection: React.FC = () => {
               </div>
               <div className="text-left">
                 <div className="text-xs font-medium text-emerald-100 uppercase tracking-wider">
-                  Call Us Anytime
+                  Call Us
                 </div>
                 <div className="text-base font-extrabold text-white">
                   {clientConfig.phoneDisplay}
@@ -87,7 +87,7 @@ export const ContactSection: React.FC = () => {
             <div className="flex flex-col md:flex-row md:items-center justify-between gap-6">
               <div>
                 <h4 className="text-xs font-bold uppercase tracking-wider text-slate-400 mb-2">
-                  Immediate Dispatch Available Across:
+                  Service Areas:
                 </h4>
                 <div className="flex flex-wrap gap-1.5">
                   {clientConfig.serviceAreas.map((town, idx) => (
@@ -101,7 +101,7 @@ export const ContactSection: React.FC = () => {
                 </div>
               </div>
 
-              {/* Guarantees note */}
+              {/* Business details */}
               <div className="shrink-0 flex flex-col gap-2 text-xs text-slate-400">
                 {clientConfig.licenseNumber && (
                   <div className="flex items-center gap-1.5">
@@ -111,7 +111,7 @@ export const ContactSection: React.FC = () => {
                 )}
                 <div className="flex items-center gap-1.5">
                   <Clock className="w-4 h-4 text-amber-400 shrink-0" />
-                  <span>24/7 Priority Emergency Coverage</span>
+                  <span>[Add a verified availability note]</span>
                 </div>
               </div>
             </div>

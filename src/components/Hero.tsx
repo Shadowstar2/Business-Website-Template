@@ -81,11 +81,11 @@ export const Hero: React.FC = () => {
             )}
             <div className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>100% Satisfaction Guarantee</span>
+              <span>[Add a verified customer benefit]</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Clock className="w-4 h-4 text-amber-400 shrink-0" />
-              <span>Same-Day Appointments</span>
+              <span>[Add availability details]</span>
             </div>
           </div>
         </div>

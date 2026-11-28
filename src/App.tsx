@@ -12,7 +12,6 @@ import { MobileBottomBar } from './components/MobileBottomBar';
 
 export const App: React.FC = () => {
   useEffect(() => {
-    // Set dynamic document title and meta description from clientConfig
     document.title = `${clientConfig.businessName} | ${clientConfig.tagline}`;
     
     let metaDescription = document.querySelector('meta[name="description"]');
@@ -23,7 +22,7 @@ export const App: React.FC = () => {
     }
     metaDescription.setAttribute(
       'content',
-      `${clientConfig.businessName} provides ${clientConfig.tradeCategory.toLowerCase()} services in ${clientConfig.serviceAreas.slice(0, 4).join(', ')}. Call ${clientConfig.phoneDisplay} today!`
+      `${clientConfig.description} ${clientConfig.tradeCategory} serving ${clientConfig.serviceAreas.slice(0, 4).join(', ')}.`
     );
   }, []);
 

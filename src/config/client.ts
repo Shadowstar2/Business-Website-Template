@@ -6,13 +6,13 @@ export interface ClientStat {
 export interface ClientService {
   title: string;
   description: string;
-  icon: string; // Lucide icon name, e.g. "Wrench", "Flame", "Droplets", "ShieldAlert", "Search", "Bath"
+  icon: string;
 }
 
 export interface ClientReview {
   author: string;
   town: string;
-  rating: number; // 1 to 5
+  rating: number;
   text: string;
 }
 
@@ -27,14 +27,14 @@ export interface ClientFAQ {
 }
 
 export interface ClientTheme {
-  primaryColor: string; // e.g. slate/navy hex or identifier
-  accentColor: string;  // crisp blue/sky
+  primaryColor: string;
+  accentColor: string;
 }
 
 export interface ClientConfig {
   businessName: string;
   tagline: string;
-  description: string; // Crisp 2-3 sentence plain-English summary of identity, specialty, and territory
+  description: string;
   tradeCategory: string;
   phoneDisplay: string;
   phoneHref: string;
@@ -53,113 +53,54 @@ export interface ClientConfig {
   faq: ClientFAQ[];
 }
 
+// Replace these sample values with accurate business details before publishing.
 export const clientConfig: ClientConfig = {
-  businessName: "Waltham Precision Plumbing & Heating",
-  tagline: "Trusted Local Masters for Fast Plumbing, Heating & Drain Solutions",
-  description: "Waltham Precision Plumbing & Heating is an independent, locally operated team providing master-level residential and commercial trade services across Greater Boston. We specialize in fast emergency leak remediation, high-efficiency boiler and water heater installations, and comprehensive drain cleaning. Backed by guaranteed flat-rate pricing and licensed technicians, we make solving property issues simple and stress-free.",
-  tradeCategory: "Licensed Plumbing & Heating Contractors",
-  phoneDisplay: "(781) 555-0192",
-  phoneHref: "tel:+17815550192",
-  smsHref: "sms:+17815550192",
-  email: "service@walthamprecisionplumbing.example",
-  emailHref: "mailto:service@walthamprecisionplumbing.example",
-  address: "142 Prospect Street, Waltham, MA 02453",
-  serviceAreas: [
-    "Waltham",
-    "Newton",
-    "Watertown",
-    "Belmont",
-    "Lexington",
-    "Wellesley",
-    "Needham",
-    "Arlington"
-  ],
-  licenseNumber: "MA Master Plumber Lic #18492 & Gas Fitter #19204",
-  emergencyBadge: true,
+  businessName: "[Business Name]",
+  tagline: "[A short headline describing your business]",
+  description: "[Add a brief introduction to your business, the services you provide, and the customers or areas you serve.]",
+  tradeCategory: "[Business Category]",
+  phoneDisplay: "[Phone Number]",
+  // Contact actions point to the contact section until real contact details are added.
+  phoneHref: "#contact",
+  smsHref: "#contact",
+  email: "[Email Address]",
+  emailHref: "#contact",
+  address: "[Street Address, City, State ZIP]",
+  serviceAreas: ["[City or Area]", "[City or Area]", "[City or Area]", "[City or Area]"],
+  licenseNumber: "[License, certification, or credential]",
+  emergencyBadge: false,
   theme: {
-    primaryColor: "#0f172a", // slate-900 / navy
-    accentColor: "#0284c7"   // sky-600
+    primaryColor: "#0f172a",
+    accentColor: "#0284c7"
   },
   stats: [
-    { label: "Google Verified Rating", value: "4.9 ★" },
-    { label: "Emergency Response", value: "24/7 Available" },
-    { label: "Local Trade Experience", value: "18+ Years" },
-    { label: "Upfront Fixed Pricing", value: "100% Guaranteed" }
+    { label: "[Customer Rating]", value: "[Rating]" },
+    { label: "[Availability]", value: "[Your Hours]" },
+    { label: "[Years in Business]", value: "[10+ Years]" },
+    { label: "[Key Benefit]", value: "[Your Promise]" }
   ],
   services: [
-    {
-      title: "Emergency Plumbing & Leak Repair",
-      description: "Rapid response to burst pipes, ceiling leaks, active water damage, and failing valves before water wrecks your home.",
-      icon: "ShieldAlert"
-    },
-    {
-      title: "Water Heaters & Tankless Systems",
-      description: "Comprehensive installation, maintenance, and emergency replacements for traditional tank and high-efficiency tankless units.",
-      icon: "Flame"
-    },
-    {
-      title: "Drain Cleaning & Hydro-Jetting",
-      description: "Complete clearing of stubborn sink, shower, and main sewer line blockages with heavy-duty mechanical snaking and camera inspections.",
-      icon: "Droplets"
-    },
-    {
-      title: "Boiler & Heating System Service",
-      description: "Annual tune-ups, zone valve repairs, circulator pump replacements, and high-efficiency gas boiler upgrades for Massachusetts winters.",
-      icon: "FlameKindling"
-    },
-    {
-      title: "Bathroom & Kitchen Fixtures",
-      description: "Professional installation of high-performance toilets, faucets, garbage disposals, deep soaking tubs, and custom shower valves.",
-      icon: "Bath"
-    },
-    {
-      title: "Gas Piping & Line Safety Inspections",
-      description: "Licensed master gas fitting for stove connections, standby generators, outdoor fire pits, and comprehensive code compliance checks.",
-      icon: "Wrench"
-    }
+    { title: "[Service One]", description: "[Describe this service and the value it provides to your customers.]", icon: "Wrench" },
+    { title: "[Service Two]", description: "[Describe this service and the value it provides to your customers.]", icon: "Flame" },
+    { title: "[Service Three]", description: "[Describe this service and the value it provides to your customers.]", icon: "Droplets" },
+    { title: "[Service Four]", description: "[Describe this service and the value it provides to your customers.]", icon: "ShieldAlert" },
+    { title: "[Service Five]", description: "[Describe this service and the value it provides to your customers.]", icon: "Bath" },
+    { title: "[Service Six]", description: "[Describe this service and the value it provides to your customers.]", icon: "Search" }
   ],
   hours: [
-    { days: "Monday - Friday", time: "7:00 AM - 6:00 PM" },
-    { days: "Saturday", time: "8:00 AM - 4:00 PM" },
-    { days: "Sunday", time: "Emergency On-Call Only" },
-    { days: "Emergency Dispatch", time: "24 Hours / 7 Days a Week" }
+    { days: "[Days of the week]", time: "[Opening hours]" },
+    { days: "[Weekend or additional days]", time: "[Opening hours]" },
+    { days: "[Holiday or special hours]", time: "[Availability]" }
   ],
   reviews: [
-    {
-      author: "David M.",
-      town: "Waltham",
-      rating: 5,
-      text: "Our main line backed up on a freezing Saturday evening. Waltham Precision had a master technician at our house in under 45 minutes. Upfront pricing, spotless cleanup, and polite professionals. Saved our basement!"
-    },
-    {
-      author: "Sarah K.",
-      town: "Newton",
-      rating: 5,
-      text: "Replaced our 15-year-old leaking water heater with a high-efficiency Navien tankless system. The crew walked us through every rebate, finished ahead of schedule, and left the utility room cleaner than they found it."
-    },
-    {
-      author: "Robert T.",
-      town: "Belmont",
-      rating: 5,
-      text: "Fair, transparent, and honest tradespeople. They diagnosed a tricky pressure valve issue that two other companies couldn't figure out. Highly recommended for any homeowner in the Greater Boston area."
-    }
+    { author: "[Customer Name]", town: "[City or Area]", rating: 0, text: "[Add an authentic customer review here, with permission.]" },
+    { author: "[Customer Name]", town: "[City or Area]", rating: 0, text: "[Add an authentic customer review here, with permission.]" },
+    { author: "[Customer Name]", town: "[City or Area]", rating: 0, text: "[Add an authentic customer review here, with permission.]" }
   ],
   faq: [
-    {
-      question: "Do you offer genuine 24/7 emergency service?",
-      answer: "Yes. When you call our emergency line outside standard business hours, your call is immediately routed to our on-call licensed master technician—not an automated answering service. We dispatch trucks stocked with core emergency parts."
-    },
-    {
-      question: "How does your pricing work? Are there surprise charges?",
-      answer: "We strictly practice transparent, upfront flat-rate pricing. Before any wrench touches a pipe, our technician inspects the issue and presents you with a clear, written estimate with exact options. You approve the price before work begins."
-    },
-    {
-      question: "Are your technicians fully licensed, insured, and background-checked?",
-      answer: "Every member of our team is fully licensed in Massachusetts, thoroughly background-checked, drug-tested, and covered by comprehensive general liability and workers' compensation insurance."
-    },
-    {
-      question: "Do you offer warranties on your labor and installed parts?",
-      answer: "All our standard repairs and installations carry our 1-Year Craftsmanship Guarantee in addition to all full manufacturer equipment warranties on water heaters, boilers, and fixtures."
-    }
+    { question: "[What is a common question customers ask?]", answer: "[Add a clear, accurate answer to this question.]" },
+    { question: "[What should customers know before booking?]", answer: "[Explain your process, pricing, or next steps.]" },
+    { question: "[What areas do you serve?]", answer: "[List the locations or service area you cover.]" },
+    { question: "[What guarantees or policies do you offer?]", answer: "[Describe only the policies or guarantees your business actually provides.]" }
   ]
 };

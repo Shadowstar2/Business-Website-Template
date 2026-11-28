@@ -1,5 +1,5 @@
 import React from 'react';
-import { Star, CheckCircle, Quote } from 'lucide-react';
+import { Star, Quote } from 'lucide-react';
 import { clientConfig } from '../config/client';
 
 export const Reviews: React.FC = () => {
@@ -12,10 +12,10 @@ export const Reviews: React.FC = () => {
             Customer Testimonials
           </span>
           <h2 className="mt-4 text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight">
-            Trusted by Homeowners Across Our Communities
+            What Customers Say
           </h2>
           <p className="mt-4 text-base sm:text-lg text-slate-600">
-            Real feedback from verified local property owners who rely on our prompt response and clean craftsmanship.
+            Add authentic customer feedback here to help visitors learn about your business.
           </p>
         </div>
 
@@ -31,7 +31,7 @@ export const Reviews: React.FC = () => {
                 <Quote className="w-8 h-8 text-slate-200 mb-3" />
 
                 {/* Star Rating */}
-                <div className="flex items-center gap-1 mb-4" aria-label={`${review.rating} out of 5 stars`}>
+                <div className="flex items-center gap-1 mb-4" aria-label={review.rating ? `${review.rating} out of 5 stars` : 'Add customer rating'}>
                   {Array.from({ length: 5 }).map((_, starIndex) => (
                     <Star
                       key={starIndex}
@@ -42,7 +42,7 @@ export const Reviews: React.FC = () => {
                       }`}
                     />
                   ))}
-                  <span className="ml-2 text-xs font-bold text-slate-700">5.0</span>
+                  <span className="ml-2 text-xs font-bold text-slate-700">{review.rating ? `${review.rating}.0` : '[Rating]'}</span>
                 </div>
 
                 {/* Review Text */}
@@ -58,14 +58,11 @@ export const Reviews: React.FC = () => {
                     {review.author}
                   </div>
                   <div className="text-xs text-slate-500 font-medium">
-                    Resident of {review.town}
+                    {review.town}
                   </div>
                 </div>
 
-                <div className="inline-flex items-center gap-1 text-[11px] font-semibold text-emerald-700 bg-emerald-50 border border-emerald-200/80 px-2 py-0.5 rounded-full">
-                  <CheckCircle className="w-3 h-3 text-emerald-600" />
-                  <span>Verified</span>
-                </div>
+                <div className="text-xs font-medium text-slate-400">[Add only with permission]</div>
               </div>
             </div>
           ))}
@@ -82,7 +79,7 @@ export const Reviews: React.FC = () => {
               ))}
             </div>
             <span className="text-xs sm:text-sm font-semibold text-slate-700">
-              Rated <strong className="text-slate-900 font-bold">4.9 / 5.0</strong> across all verified customer platforms
+              Add your verified rating or remove this summary
             </span>
           </div>
         </div>
