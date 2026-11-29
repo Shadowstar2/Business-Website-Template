@@ -131,7 +131,7 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-6">
             <span>Clean Code & Static Speed</span>
             <span>•</span>
-            <span>[Add a footer link or note]</span>
+            <span>Made by Shadowstar2</span>
           </div>
         </div>
       </div>
