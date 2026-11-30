@@ -44,7 +44,7 @@ export interface ClientConfig {
   address?: string;
   serviceAreas: string[];
   licenseNumber?: string;
-  emergencyBadge: boolean;
+  announcementBadge: boolean;
   theme: ClientTheme;
   stats: ClientStat[];
   services: ClientService[];
@@ -68,7 +68,7 @@ export const clientConfig: ClientConfig = {
   address: "[Street Address, City, State ZIP]",
   serviceAreas: ["[City or Area]", "[City or Area]", "[City or Area]", "[City or Area]"],
   licenseNumber: "[License, certification, or credential]",
-  emergencyBadge: false,
+  announcementBadge: false,
   theme: {
     primaryColor: "#0f172a",
     accentColor: "#0284c7"
@@ -76,15 +76,15 @@ export const clientConfig: ClientConfig = {
   stats: [
     { label: "[Customer Rating]", value: "[Rating]" },
     { label: "[Availability]", value: "[Your Hours]" },
-    { label: "[Years in Business]", value: "[10+ Years]" },
+    { label: "[Years in Business]", value: "[Years in Business]" },
     { label: "[Key Benefit]", value: "[Your Promise]" }
   ],
   services: [
-    { title: "[Service One]", description: "[Describe this service and the value it provides to your customers.]", icon: "Wrench" },
-    { title: "[Service Two]", description: "[Describe this service and the value it provides to your customers.]", icon: "Flame" },
-    { title: "[Service Three]", description: "[Describe this service and the value it provides to your customers.]", icon: "Droplets" },
-    { title: "[Service Four]", description: "[Describe this service and the value it provides to your customers.]", icon: "ShieldAlert" },
-    { title: "[Service Five]", description: "[Describe this service and the value it provides to your customers.]", icon: "Bath" },
+    { title: "[Service One]", description: "[Describe this service and the value it provides to your customers.]", icon: "Briefcase" },
+    { title: "[Service Two]", description: "[Describe this service and the value it provides to your customers.]", icon: "Building" },
+    { title: "[Service Three]", description: "[Describe this service and the value it provides to your customers.]", icon: "Sparkles" },
+    { title: "[Service Four]", description: "[Describe this service and the value it provides to your customers.]", icon: "CircleHelp" },
+    { title: "[Service Five]", description: "[Describe this service and the value it provides to your customers.]", icon: "CheckCircle2" },
     { title: "[Service Six]", description: "[Describe this service and the value it provides to your customers.]", icon: "Search" }
   ],
   hours: [

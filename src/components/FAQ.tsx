@@ -66,7 +66,7 @@ export const FAQ: React.FC = () => {
         {/* Quick Contact Prompt */}
         <div className="mt-12 text-center bg-slate-50 border border-slate-200 rounded-2xl p-6 sm:p-8">
           <h4 className="text-base sm:text-lg font-bold text-slate-900">
-            Have a different question or an urgent situation?
+            Have another question?
           </h4>
           <p className="text-slate-600 text-sm mt-1 mb-4">
             Add a short note about how your team can help.

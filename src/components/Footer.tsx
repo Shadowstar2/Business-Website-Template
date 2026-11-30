@@ -129,7 +129,7 @@ export const Footer: React.FC = () => {
             &copy; {currentYear} {clientConfig.businessName}. All rights reserved.
           </div>
           <div className="flex items-center gap-6">
-            <span>Clean Code & Static Speed</span>
+            <span>[Optional footer note]</span>
             <span>•</span>
             <a href="mailto:hello@example.com" className="hover:text-white transition-colors">Made by Shadowstar2</a>
           </div>

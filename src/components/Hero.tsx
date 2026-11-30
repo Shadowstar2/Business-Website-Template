@@ -16,16 +16,14 @@ export const Hero: React.FC = () => {
 
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mx-auto text-center">
-          {/* Emergency Badge Pill */}
-          {clientConfig.emergencyBadge && (
+          {/* Optional Announcement Badge */}
+          {clientConfig.announcementBadge && (
             <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-sky-950/80 border border-sky-500/30 text-sky-300 text-xs sm:text-sm font-semibold mb-6 shadow-inner">
               <span className="flex h-2 w-2 relative">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-sky-400 opacity-75"></span>
                 <span className="relative inline-flex rounded-full h-2 w-2 bg-sky-500"></span>
               </span>
-              <span>24/7 Emergency Dispatch Available</span>
-              <span className="text-slate-400">•</span>
-              <span className="text-slate-300">Fast Local Arrival</span>
+              <span>[Add a short announcement]</span>
             </div>
           )}
 
@@ -81,7 +79,7 @@ export const Hero: React.FC = () => {
             )}
             <div className="flex items-center gap-1.5">
               <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0" />
-              <span>[Add a verified customer benefit]</span>
+              <span>[Add a customer benefit]</span>
             </div>
             <div className="flex items-center gap-1.5">
               <Clock className="w-4 h-4 text-amber-400 shrink-0" />

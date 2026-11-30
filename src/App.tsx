@@ -12,18 +12,23 @@ import { MobileBottomBar } from './components/MobileBottomBar';
 
 export const App: React.FC = () => {
   useEffect(() => {
-    document.title = `${clientConfig.businessName} | ${clientConfig.tagline}`;
-    
-    let metaDescription = document.querySelector('meta[name="description"]');
-    if (!metaDescription) {
-      metaDescription = document.createElement('meta');
-      metaDescription.setAttribute('name', 'description');
-      document.head.appendChild(metaDescription);
-    }
-    metaDescription.setAttribute(
-      'content',
-      `${clientConfig.description} ${clientConfig.tradeCategory} serving ${clientConfig.serviceAreas.slice(0, 4).join(', ')}.`
-    );
+    const title = `${clientConfig.businessName} | ${clientConfig.tagline}`;
+    const description = `${clientConfig.businessName}: ${clientConfig.description}`;
+    document.title = title;
+
+    const setMetaContent = (attribute: 'name' | 'property', key: string, content: string) => {
+      let meta = document.querySelector<HTMLMetaElement>(`meta[${attribute}="${key}"]`);
+      if (!meta) {
+        meta = document.createElement('meta');
+        meta.setAttribute(attribute, key);
+        document.head.appendChild(meta);
+      }
+      meta.setAttribute('content', content);
+    };
+
+    setMetaContent('name', 'description', description);
+    setMetaContent('property', 'og:title', title);
+    setMetaContent('property', 'og:description', description);
   }, []);
 
   return (

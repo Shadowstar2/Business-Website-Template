@@ -30,6 +30,8 @@ import {
   MapPin,
   Mail,
   Calendar,
+  Briefcase,
+  Building,
   HelpCircle,
   LucideProps,
   LucideIcon
@@ -66,7 +68,9 @@ const ICON_MAP: Record<string, LucideIcon> = {
   MapPin,
   Mail,
   Calendar,
-  HelpCircle
+  HelpCircle,
+  Briefcase,
+  Building
 };
 
 interface DynamicIconProps extends LucideProps {
@@ -74,6 +78,6 @@ interface DynamicIconProps extends LucideProps {
 }
 
 export const DynamicIcon: React.FC<DynamicIconProps> = ({ name, ...props }) => {
-  const IconComponent = ICON_MAP[name] || Wrench;
+  const IconComponent = ICON_MAP[name] || Briefcase;
   return <IconComponent {...props} />;
 };

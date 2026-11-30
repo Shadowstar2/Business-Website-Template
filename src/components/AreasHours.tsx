@@ -49,7 +49,7 @@ export const AreasHours: React.FC = () => {
                     Outside this service area?
                   </h4>
                   <p className="mt-1 text-sm text-slate-600">
-                    We frequently accommodate customers in neighboring communities. Call{' '}
+                    Add a note about availability outside these locations. Call{' '}
                     <a href={clientConfig.phoneHref} className="font-semibold text-sky-700 hover:underline">
                       {clientConfig.phoneDisplay}
                     </a>{' '}
@@ -96,7 +96,7 @@ export const AreasHours: React.FC = () => {
                 <ShieldCheck className="w-6 h-6 text-emerald-400 shrink-0 mt-0.5" />
                 <div>
                   <div className="text-xs font-semibold uppercase tracking-wider text-slate-400">
-                    Official State Licensing & Insurance
+                    Credentials & Coverage
                   </div>
                   <div className="text-sm font-bold text-white mt-0.5">
                     {clientConfig.licenseNumber}
