@@ -131,7 +131,7 @@ export const Footer: React.FC = () => {
           <div className="flex items-center gap-6">
             <span>[Optional footer note]</span>
             <span>•</span>
-            <a href="mailto:hello@example.com" className="hover:text-white transition-colors">Made by Shadowstar2</a>
+            <a href="mailto:shadowstardev@gmail.com" className="hover:text-white transition-colors">Made by Shadowstar2</a>
           </div>
         </div>
       </div>
